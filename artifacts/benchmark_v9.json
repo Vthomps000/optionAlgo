@@ -1,0 +1,20 @@
+{
+  "schema_ver": "v9_ml_brier_touch",
+  "target_col": "target_tb",
+  "split_method": "date_grouped_purged_embargo",
+  "holdout_rows": 2398,
+  "holdout_brier": 0.26712772250175476,
+  "holdout_logloss": 0.730743408203125,
+  "holdout_hc_coverage": 0.8361134278565471,
+  "holdout_hc_precision": 0.0,
+  "diversity_blend": 0.3,
+  "weights": {
+    "gb": 0.14285714285714285,
+    "rf": 0.14285714285714285,
+    "et": 0.14285714285714285,
+    "ada": 0.14285714285714285,
+    "mlp": 0.14285714285714285,
+    "lr": 0.14285714285714285,
+    "xgb": 0.14285714285714285
+  }
+}

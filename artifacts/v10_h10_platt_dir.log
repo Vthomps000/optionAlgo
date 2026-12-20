@@ -1,0 +1,20 @@
+{
+  "schema_ver": "v10_ml_oof_cal",
+  "target_col": "target_dir",
+  "feature_set": "pruned",
+  "cal_method": "platt",
+  "horizon": 10,
+  "holdout_rows": 2737,
+  "holdout_brier": 0.24854716055709436,
+  "holdout_logloss": 0.6902537280580077,
+  "holdout_hc_coverage": 0.0,
+  "holdout_hc_precision": 0.0,
+  "weights": {
+    "gb": 0.1641961012398477,
+    "rf": 0.16555088927879594,
+    "et": 0.17017197543917503,
+    "mlp": 0.16450215328706042,
+    "lr": 0.1712070241907608,
+    "xgb": 0.16437185656436004
+  }
+}

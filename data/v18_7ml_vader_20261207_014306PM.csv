@@ -1,0 +1,301 @@
+num,ticker,media_source,published_est,headline,compound,pos,neu,neg,sentiment
+1,ZCMD,fiscal.ai,12/07/2026 1:43 PM EST,Zhongchao Inc. Announces Pricing of $3 Million Registered Offering,0.0,0.0,1.0,0.0,NEUTRAL
+2,ZCMD,fiscal.ai,12/07/2026 1:43 PM EST,Zhongchao Inc. Announces 1-for-2 Share Consolidation,0.296,0.306,0.694,0.0,BULLISH
+3,ZCMD,fiscal.ai,12/07/2026 1:43 PM EST,Zhongchao Inc. Executes 1-for-3 Reverse Stock Split,0.0,0.0,1.0,0.0,NEUTRAL
+4,NVDA,fiscal.ai,12/07/2026 1:43 PM EST,NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony,0.4767,0.256,0.744,0.0,BULLISH
+5,NVDA,fiscal.ai,12/07/2026 1:43 PM EST,US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang,-0.5267,0.0,0.793,0.207,BEARISH
+6,NVDA,fiscal.ai,12/07/2026 1:43 PM EST,NVIDIA CEO Comments on New Chip Export Rules,0.0,0.0,1.0,0.0,NEUTRAL
+7,NVDA,fiscal.ai,12/07/2026 1:43 PM EST,Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions,0.4767,0.279,0.721,0.0,BULLISH
+8,NVDA,fiscal.ai,12/07/2026 1:43 PM EST,NVIDIA Executives Testify Before Congress Regarding AI Chip Exports,0.0,0.0,1.0,0.0,NEUTRAL
+9,NVDA,fiscal.ai,12/07/2026 1:43 PM EST,Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference,0.2732,0.208,0.792,0.0,BULLISH
+10,NVDA,fiscal.ai,12/07/2026 1:43 PM EST,ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety,0.4215,0.189,0.811,0.0,BULLISH
+11,NVDA,fiscal.ai,12/07/2026 1:43 PM EST,NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe,0.0772,0.206,0.606,0.188,BULLISH
+12,ZYN,fiscal.ai,12/07/2026 1:43 PM EST,PTL Limited Announces Unaudited Financial Results for the First Half of Fiscal Year 2026,0.5319,0.238,0.658,0.104,BULLISH
+13,ZYN,fiscal.ai,12/07/2026 1:43 PM EST,PTL Limited (ZYN) Subject to Volatility Trading Halt,0.5319,0.354,0.49,0.155,BULLISH
+14,SOXL,Market Feed,12/07/2026 1:43 PM EST,SOXL trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+15,SOXL,Market Feed,12/07/2026 1:43 PM EST,SOXL volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+16,AMOD,fiscal.ai,12/07/2026 1:43 PM EST,Alpha Modus Subsidiary Settles Patent Infringement Litigation with Stratacache,-0.5994,0.0,0.588,0.412,BEARISH
+17,AMOD,fiscal.ai,12/07/2026 1:43 PM EST,Alpha Modus Announces Subsidiary's Non-Binding Letter of Intent for Potential ChainGPT Transaction,0.0,0.0,1.0,0.0,NEUTRAL
+18,AMOD,fiscal.ai,12/07/2026 1:43 PM EST,Alpha Modus Announces $7.25 Million Registered Direct Offering,0.0,0.0,1.0,0.0,NEUTRAL
+19,AMOD,fiscal.ai,12/07/2026 1:43 PM EST,"Alpha Modus Provides Corporate Update on Digital Assets, ARIA Expansion, and Patent Litigation",-0.0258,0.117,0.759,0.124,NEUTRAL
+20,AMOD,fiscal.ai,12/07/2026 1:43 PM EST,Alpha Modus Signs ARIA AI Beta Agreement with Greer's Markets,0.4939,0.262,0.738,0.0,BULLISH
+21,AMOD,fiscal.ai,12/07/2026 1:43 PM EST,Alpha Modus Regains Compliance With Nasdaq Listing Rules,0.0,0.0,1.0,0.0,NEUTRAL
+22,AMOD,fiscal.ai,12/07/2026 1:43 PM EST,Alpha Modus Granted 13th Patent Covering Retail Media Handoff,0.25,0.2,0.8,0.0,BULLISH
+23,AMOD,fiscal.ai,12/07/2026 1:43 PM EST,Alpha Modus Executes 1-for-40 Reverse Stock Split,0.0,0.0,1.0,0.0,NEUTRAL
+24,BFLR,Market Feed,12/07/2026 1:43 PM EST,BFLR trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+25,BFLR,Market Feed,12/07/2026 1:43 PM EST,BFLR volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+26,SNXX,Market Feed,12/07/2026 1:43 PM EST,SNXX trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+27,SNXX,Market Feed,12/07/2026 1:43 PM EST,SNXX volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+28,INV,fiscal.ai,12/07/2026 1:43 PM EST,"Innventure, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceedings",0.0,0.0,1.0,0.0,NEUTRAL
+29,INV,fiscal.ai,12/07/2026 1:43 PM EST,Innventure Reports Third Quarter 2026 Results and Strategic Repositioning,0.0,0.0,1.0,0.0,NEUTRAL
+30,INV,fiscal.ai,12/07/2026 1:43 PM EST,Innventure Schedules Third Quarter 2026 Earnings Release,0.0,0.0,1.0,0.0,NEUTRAL
+31,INV,fiscal.ai,12/07/2026 1:43 PM EST,"Innventure Announces Strategic Review, Cites Near-Term Parent-Level Liquidity Needs",0.0,0.0,1.0,0.0,NEUTRAL
+32,INV,fiscal.ai,12/07/2026 1:43 PM EST,"Innventure, Inc. Announces $60 Million At-the-Market Equity Offering",0.0,0.0,1.0,0.0,NEUTRAL
+33,INV,fiscal.ai,12/07/2026 1:43 PM EST,Innventure Announces Strategic Realignment and Management Changes,0.0,0.0,1.0,0.0,NEUTRAL
+34,INV,fiscal.ai,12/07/2026 1:43 PM EST,"Innventure, Inc. Announces Board Leadership and CEO Transition",0.0,0.0,1.0,0.0,NEUTRAL
+35,INV,fiscal.ai,12/07/2026 1:43 PM EST,"Law Offices of Frank R. Cruz Files Securities Class Action Lawsuit Against Innventure, Inc.",0.0772,0.137,0.745,0.118,BULLISH
+36,WFF,fiscal.ai,12/07/2026 1:43 PM EST,WF Holding Limited Announces Share Consolidation,0.0772,0.272,0.494,0.235,BULLISH
+37,WFF,fiscal.ai,12/07/2026 1:43 PM EST,WF Holding Limited Terminates Additional Purchase Right from October Offering,-0.2263,0.0,0.826,0.174,BEARISH
+38,WFF,fiscal.ai,12/07/2026 1:43 PM EST,WF Holding Limited Closes $18 Million Registered Direct Offering,-0.2263,0.0,0.808,0.192,BEARISH
+39,WFF,fiscal.ai,12/07/2026 1:43 PM EST,WF Holding Limited Announces $18 Million Registered Direct Offering,-0.2263,0.0,0.808,0.192,BEARISH
+40,WFF,fiscal.ai,12/07/2026 1:43 PM EST,WF Holding Limited Executes 1-for-5 Reverse Stock Split,-0.2263,0.0,0.787,0.213,BEARISH
+41,WFF,fiscal.ai,12/07/2026 1:43 PM EST,WF Holding Limited Approves 1-for-10 Reverse Stock Split,0.2023,0.255,0.566,0.179,BULLISH
+42,WFF,fiscal.ai,12/07/2026 1:43 PM EST,WF Holding Limited Regains Compliance with Nasdaq Minimum Bid Price Rule,-0.2263,0.0,0.84,0.16,BEARISH
+43,IBIT,Market Feed,12/07/2026 1:43 PM EST,IBIT trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+44,IBIT,Market Feed,12/07/2026 1:43 PM EST,IBIT volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+45,SPDN,Market Feed,12/07/2026 1:43 PM EST,SPDN trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+46,SPDN,Market Feed,12/07/2026 1:43 PM EST,SPDN volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+47,ANT,fiscal.ai,12/07/2026 1:43 PM EST,Anthropic CEO Dario Amodei Advocates for AI Development Slowdown,0.0,0.0,1.0,0.0,NEUTRAL
+48,ANT,fiscal.ai,12/07/2026 1:43 PM EST,Anthropic and OpenAI Face Potential EU Scrutiny Following Agentic AI Breaches,0.0,0.0,1.0,0.0,NEUTRAL
+49,ANT,fiscal.ai,12/07/2026 1:43 PM EST,Anthropic Pays $9.3 Million Settlement to Bloomsbury Over AI Training Data,0.0,0.0,1.0,0.0,NEUTRAL
+50,ANT,fiscal.ai,12/07/2026 1:43 PM EST,Anthropic Refuses to Provide Unredacted METR Report to UK Parliament,0.0,0.0,1.0,0.0,NEUTRAL
+51,ANT,fiscal.ai,12/07/2026 1:43 PM EST,OpenAI and Anthropic Issue Joint Statement on Cryptographic Vulnerabilities,-0.1531,0.0,0.833,0.167,BEARISH
+52,ANT,fiscal.ai,12/07/2026 1:43 PM EST,Daiichi Life to Deploy Anthropic's Claude Mythos for Cyber Defense,0.128,0.143,0.857,0.0,BULLISH
+53,ANT,fiscal.ai,12/07/2026 1:43 PM EST,Anthropic and Tech Peers Issue Joint Statement Supporting Post-Quantum Cryptography Adoption,0.4404,0.225,0.775,0.0,BULLISH
+54,ANT,fiscal.ai,12/07/2026 1:43 PM EST,Anthropic to Reportedly Create AI Lab in India,0.2732,0.231,0.769,0.0,BULLISH
+55,SNDK,fiscal.ai,12/07/2026 1:43 PM EST,SanDisk Stock Jumps Following CEO Defense and Analyst Boost,0.4939,0.375,0.625,0.0,BULLISH
+56,SNDK,fiscal.ai,12/07/2026 1:43 PM EST,Goldman Sachs Adjusts Price Target on Sandisk Corporation,0.0,0.0,1.0,0.0,NEUTRAL
+57,SNDK,fiscal.ai,12/07/2026 1:43 PM EST,SanDisk Shares Decline Amid First Monthly Drop in NAND Flash Contract Prices in Nearly Two Years,0.0258,0.12,0.765,0.115,NEUTRAL
+58,SNDK,fiscal.ai,12/07/2026 1:43 PM EST,Rosenblatt Analyst Issues Positive Note on SanDisk,0.5574,0.375,0.625,0.0,BULLISH
+59,SNDK,fiscal.ai,12/07/2026 1:43 PM EST,Tradr Launches New Leveraged ETF Tracking SanDisk,0.0,0.0,1.0,0.0,NEUTRAL
+60,SNDK,fiscal.ai,12/07/2026 1:43 PM EST,SanDisk Included in S&P 100 Index,0.0,0.0,1.0,0.0,NEUTRAL
+61,SNDK,fiscal.ai,12/07/2026 1:43 PM EST,SanDisk Issues Strong Long-Term Forward Guidance,0.5106,0.398,0.602,0.0,BULLISH
+62,SNDK,fiscal.ai,12/07/2026 1:43 PM EST,Tradr ETFs Announces Launch of Triple Threat Series Including Memory ETF Featuring SanDisk,-0.5267,0.0,0.779,0.221,BEARISH
+63,SOXS,Market Feed,12/07/2026 1:43 PM EST,SOXS trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+64,SOXS,Market Feed,12/07/2026 1:43 PM EST,SOXS volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+65,FFAI,fiscal.ai,12/07/2026 1:43 PM EST,Faraday Future Receives Nasdaq Delisting Notice and Reports Record Monthly Robot Sales,0.4215,0.203,0.797,0.0,BULLISH
+66,FFAI,fiscal.ai,12/07/2026 1:43 PM EST,Faraday Future Receives Nasdaq Delisting Determination,0.4019,0.351,0.649,0.0,BULLISH
+67,FFAI,fiscal.ai,12/07/2026 1:43 PM EST,Faraday Future Highlights Expected $41 Million Equity Position in FF EAI Robotics Ecosystem,0.5473,0.227,0.773,0.0,BULLISH
+68,FFAI,fiscal.ai,12/07/2026 1:43 PM EST,Faraday Future Remediates Material Weaknesses and Expands Robotics Education Partnerships,-0.2732,0.118,0.672,0.21,BEARISH
+69,FFAI,fiscal.ai,12/07/2026 1:43 PM EST,Faraday Future Announces 2026 Third Quarter Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+70,FFAI,fiscal.ai,12/07/2026 1:43 PM EST,Faraday Future and FFR Announce Q3 2026 Earnings Call Dates,0.2263,0.174,0.826,0.0,BULLISH
+71,FFAI,fiscal.ai,12/07/2026 1:43 PM EST,"Faraday Future Announces Special Meeting of Stockholders for December 15, 2026",0.4019,0.213,0.787,0.0,BULLISH
+72,FFAI,fiscal.ai,12/07/2026 1:43 PM EST,FF EAI Robotics Ecosystem (FFR) Reports Record October Robot Sales,0.7456,0.442,0.558,0.0,BULLISH
+73,TQQQ,Market Feed,12/07/2026 1:43 PM EST,TQQQ trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+74,TQQQ,Market Feed,12/07/2026 1:43 PM EST,TQQQ volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+75,TSLL,Market Feed,12/07/2026 1:43 PM EST,TSLL trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+76,TSLL,Market Feed,12/07/2026 1:43 PM EST,TSLL volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+77,SPCX,fiscal.ai,12/07/2026 1:43 PM EST,Tesla and SpaceX Terminate Merger Talks,0.0,0.0,1.0,0.0,NEUTRAL
+78,SPCX,fiscal.ai,12/07/2026 1:43 PM EST,"SpaceX to Deorbit Approximately 1,000 Starlink Satellites",0.0,0.0,1.0,0.0,NEUTRAL
+79,SPCX,fiscal.ai,12/07/2026 1:43 PM EST,SpaceX Successfully Launches MDA CHORUS™ Constellation Satellites,0.4939,0.286,0.714,0.0,BULLISH
+80,SPCX,fiscal.ai,12/07/2026 1:43 PM EST,SpaceX Schedules Upcoming Falcon 9 Launch for December 4,0.0,0.0,1.0,0.0,NEUTRAL
+81,SPCX,fiscal.ai,12/07/2026 1:43 PM EST,Ontario Auditor General to Probe SpaceX Settlement,0.0,0.0,1.0,0.0,NEUTRAL
+82,SPCX,fiscal.ai,12/07/2026 1:43 PM EST,Tesla and SpaceX Joint Venture Terafab Faces Manufacturing Delays,0.0,0.0,1.0,0.0,NEUTRAL
+83,SPCX,fiscal.ai,12/07/2026 1:43 PM EST,SpaceX Connects Colossus 2 Data Center to Tennessee Valley Authority Grid,0.0772,0.115,0.885,0.0,BULLISH
+84,SPCX,fiscal.ai,12/07/2026 1:43 PM EST,Ukrainian-American Groups Petition FCC to Block SpaceX Spectrum Deal,-0.4404,0.0,0.734,0.266,BEARISH
+85,TSLA,fiscal.ai,12/07/2026 1:43 PM EST,Jefferies Adjusts Price Target on Tesla to $435 From $375,0.0,0.0,1.0,0.0,NEUTRAL
+86,TSLA,fiscal.ai,12/07/2026 1:43 PM EST,Tesla Expands Robotaxi Service Area in Austin,0.1027,0.189,0.811,0.0,BULLISH
+87,TSLA,fiscal.ai,12/07/2026 1:43 PM EST,California Judge Issues Tentative Ruling in Tesla Race Discrimination Case,0.0,0.0,1.0,0.0,NEUTRAL
+88,TSLA,fiscal.ai,12/07/2026 1:43 PM EST,NHTSA Closes Defect Petition Into Estimated 2.2 Million Tesla Vehicles,-0.34,0.0,0.789,0.211,BEARISH
+89,TSLA,fiscal.ai,12/07/2026 1:43 PM EST,Tesla Rolls Out Assisted Driving Features in China,0.0,0.0,1.0,0.0,NEUTRAL
+90,TSLA,fiscal.ai,12/07/2026 1:43 PM EST,France to Support Approval of Tesla Assisted Driving in EU,0.7003,0.42,0.58,0.0,BULLISH
+91,TSLA,fiscal.ai,12/07/2026 1:43 PM EST,Tesla UK Car Registrations Increase 37.5% in November 2026,0.3182,0.223,0.777,0.0,BULLISH
+92,TSLA,fiscal.ai,12/07/2026 1:43 PM EST,Elon Musk Targets Global Autonomous Driving Availability by 2027,0.0,0.0,1.0,0.0,NEUTRAL
+93,LAES,fiscal.ai,12/07/2026 1:43 PM EST,SEALSQ and Partners Outline 'From Silicon to Settlement' Post-Quantum Strategy,0.0,0.0,1.0,0.0,NEUTRAL
+94,LAES,fiscal.ai,12/07/2026 1:43 PM EST,SEALSQ Provides Update on Proposed Acquisition of QuintessenceLabs,0.0,0.0,1.0,0.0,NEUTRAL
+95,LAES,fiscal.ai,12/07/2026 1:43 PM EST,SEALSQ and Partners Advance Autonomous Energy Transaction Capabilities,0.2732,0.231,0.769,0.0,BULLISH
+96,LAES,fiscal.ai,12/07/2026 1:43 PM EST,SEALSQ Lists on Euronext Growth Paris,0.3818,0.342,0.658,0.0,BULLISH
+97,LAES,fiscal.ai,12/07/2026 1:43 PM EST,SEALSQ Announces Distribution of Quantum Shield QS7001 Evaluation Kits,0.0,0.0,1.0,0.0,NEUTRAL
+98,LAES,fiscal.ai,12/07/2026 1:43 PM EST,SEALSQ Issues Assessment of Anthropic Research on Lattice-Based Cryptography,0.0,0.0,1.0,0.0,NEUTRAL
+99,LAES,fiscal.ai,12/07/2026 1:43 PM EST,"SEALSQ, WISeQey, and Wecan Group Collaborate on Post-Quantum Security for Financial Institutions",0.34,0.179,0.821,0.0,BULLISH
+100,LAES,fiscal.ai,12/07/2026 1:43 PM EST,SEALSQ to Participate in Maxim Group's Emerging Quantum Technology Conference,0.0,0.0,1.0,0.0,NEUTRAL
+101,INTC,fiscal.ai,12/07/2026 1:43 PM EST,Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions,0.1779,0.145,0.855,0.0,BULLISH
+102,INTC,fiscal.ai,12/07/2026 1:43 PM EST,Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing,0.0,0.0,1.0,0.0,NEUTRAL
+103,INTC,fiscal.ai,12/07/2026 1:43 PM EST,GIGAIPC Launches New Industrial Computing Solutions Powered by Intel Core Ultra Series 3,0.1779,0.124,0.876,0.0,BULLISH
+104,INTC,fiscal.ai,12/07/2026 1:43 PM EST,HPE Launches Fault-Tolerant Systems Powered by Intel Xeon 6 Processors,0.0,0.0,1.0,0.0,NEUTRAL
+105,INTC,fiscal.ai,12/07/2026 1:43 PM EST,BNP Paribas Adjusts Price Target on Intel to $60 From $70,0.0,0.0,1.0,0.0,NEUTRAL
+106,INTC,fiscal.ai,12/07/2026 1:43 PM EST,Intel Announces Executive Participation in Upcoming Investor Conferences,0.0,0.0,1.0,0.0,NEUTRAL
+107,INTC,fiscal.ai,12/07/2026 1:43 PM EST,Glows.ai Joins Intel's Innovation Pass Program at SC26,0.3818,0.271,0.729,0.0,BULLISH
+108,INTC,fiscal.ai,12/07/2026 1:43 PM EST,Fubon Securities Adjusts Price Target on Intel,0.296,0.268,0.732,0.0,BULLISH
+109,POAS,fiscal.ai,12/07/2026 1:43 PM EST,Phaos Technology Holdings (Cayman) Limited Appoints New CEO and Interim CFO,-0.2263,0.0,0.84,0.16,BEARISH
+110,POAS,fiscal.ai,12/07/2026 1:43 PM EST,Phaos Technology Holdings (Cayman) Limited Completes Advanced Photonics Laboratory at Leading Singapore Research Institution,0.0258,0.126,0.755,0.119,NEUTRAL
+111,POAS,fiscal.ai,12/07/2026 1:43 PM EST,Phaos Technology Explores AI-Enabled Automated Car Wash Opportunity in Southeast Asia,0.4215,0.219,0.781,0.0,BULLISH
+112,POAS,fiscal.ai,12/07/2026 1:43 PM EST,Phaos Technology Holdings (Cayman) Limited Corrects Disclosure Regarding Shareholdings,-0.2263,0.0,0.808,0.192,BEARISH
+113,POAS,fiscal.ai,12/07/2026 1:43 PM EST,Phaos Technology Holdings (Cayman) Limited Responds to Unusual Market Activity,-0.2263,0.0,0.826,0.174,BEARISH
+114,POAS,fiscal.ai,12/07/2026 1:43 PM EST,Phaos Technology Holdings (Cayman) Limited Issues Going Concern Disclosure,-0.2263,0.0,0.808,0.192,BEARISH
+115,POAS,fiscal.ai,12/07/2026 1:43 PM EST,Phaos Technology Holdings (Cayman) Limited Files Annual Report on Form 20-F,-0.2263,0.0,0.84,0.16,BEARISH
+116,POAS,fiscal.ai,12/07/2026 1:43 PM EST,Phaos Technology Holdings (Cayman) Limited Announces Entry Into Securities Purchase Agreement,0.5423,0.353,0.523,0.124,BULLISH
+117,GRAB,fiscal.ai,12/07/2026 1:43 PM EST,redBus Integrates Booking Services into Grab App in Malaysia,0.0,0.0,1.0,0.0,NEUTRAL
+118,GRAB,fiscal.ai,12/07/2026 1:43 PM EST,"Grab, SoftBank, and Malaysian State-Owned Enterprise Announce $1.85 Billion AI Infrastructure Investment",0.0,0.0,1.0,0.0,NEUTRAL
+119,GRAB,fiscal.ai,12/07/2026 1:43 PM EST,Grab Expands Service Operations to Puerto Princesa,0.1027,0.189,0.811,0.0,BULLISH
+120,GRAB,fiscal.ai,12/07/2026 1:43 PM EST,Grab Holdings Lifts Annual Revenue Forecast,0.0,0.0,1.0,0.0,NEUTRAL
+121,GRAB,fiscal.ai,12/07/2026 1:43 PM EST,Taiwan Fair Trade Commission Rejects Grab's Acquisition of Foodpanda Taiwan,-0.2263,0.17,0.593,0.237,BEARISH
+122,GRAB,fiscal.ai,12/07/2026 1:43 PM EST,Grab Holdings Ltd CFO Executes Share Sale,0.296,0.268,0.732,0.0,BULLISH
+123,GRAB,fiscal.ai,12/07/2026 1:43 PM EST,Grab Holdings Ltd Executive Sells Shares,0.296,0.306,0.694,0.0,BULLISH
+124,GRAB,fiscal.ai,12/07/2026 1:43 PM EST,Grab Philippines Upgrades GrabCar Group Ride Feature,0.5423,0.368,0.632,0.0,BULLISH
+125,RDHL,fiscal.ai,12/07/2026 1:43 PM EST,RedHill Biopharma Reports Preclinical Data for Opaganib in Chronic Lymphocytic Leukemia,0.0,0.0,1.0,0.0,NEUTRAL
+126,RDHL,fiscal.ai,12/07/2026 1:43 PM EST,RedHill Biopharma Receives 16-Month U.S. Patent Extension for Rebyota,0.0,0.0,1.0,0.0,NEUTRAL
+127,RDHL,fiscal.ai,12/07/2026 1:43 PM EST,RedHill Biopharma Highlights Strategic Transformation and Commercial Growth Strategy,0.3818,0.245,0.755,0.0,BULLISH
+128,RDHL,fiscal.ai,12/07/2026 1:43 PM EST,University of Oklahoma Awarded $2.9 Million NCI Grant for Opaganib Clinical Trial,0.6369,0.342,0.658,0.0,BULLISH
+129,RDHL,fiscal.ai,12/07/2026 1:43 PM EST,RedHill Biopharma Announces Operational Highlights and First Half 2026 Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+130,RDHL,fiscal.ai,12/07/2026 1:43 PM EST,RedHill Biopharma Acquires Commercialization Rights to Rebyota and Clenpiq from Ferring Pharmaceuticals,0.0,0.0,1.0,0.0,NEUTRAL
+131,RDHL,fiscal.ai,12/07/2026 1:43 PM EST,RedHill Biopharma Divests Talicia Business to Apotex,0.0,0.0,1.0,0.0,NEUTRAL
+132,RDHL,fiscal.ai,12/07/2026 1:43 PM EST,RedHill Biopharma Receives Notice of Allowance for Two Additional U.S. Patents Covering BEKINDA®,0.0,0.0,1.0,0.0,NEUTRAL
+133,F,fiscal.ai,12/07/2026 1:43 PM EST,Ford Confirms Plug-in Hybrid Ranger Flex for Brazilian Market,0.0,0.0,1.0,0.0,NEUTRAL
+134,F,fiscal.ai,12/07/2026 1:43 PM EST,Law Firm Announces Investigation into Ford Motor Company,0.0,0.0,1.0,0.0,NEUTRAL
+135,F,fiscal.ai,12/07/2026 1:43 PM EST,"Ford Recalls Over 704,000 SUVs Over Carbon Monoxide Leak Risk",-0.5423,0.0,0.64,0.36,BEARISH
+136,F,fiscal.ai,12/07/2026 1:43 PM EST,Ford Puma Gen-E Receives Top Green NCAP Environmental Rating,0.2023,0.184,0.816,0.0,BULLISH
+137,F,fiscal.ai,12/07/2026 1:43 PM EST,Ford Announces Over $1 Billion Investment in Thailand,0.0,0.0,1.0,0.0,NEUTRAL
+138,F,fiscal.ai,12/07/2026 1:43 PM EST,Ford to End Vehicle Production at Cologne Niehl Plant in June 2028,0.0,0.0,1.0,0.0,NEUTRAL
+139,F,fiscal.ai,12/07/2026 1:43 PM EST,Ford Evaluates Potential Introduction of Ranger MS-RT in Malaysia,0.0,0.0,1.0,0.0,NEUTRAL
+140,F,fiscal.ai,12/07/2026 1:43 PM EST,Ford Issues Vehicle Recall,0.0,0.0,1.0,0.0,NEUTRAL
+141,RETO,fiscal.ai,12/07/2026 1:43 PM EST,ReTo Eco-Solutions Announces Pricing of $10 Million Registered Direct Offering,0.0,0.0,1.0,0.0,NEUTRAL
+142,RETO,fiscal.ai,12/07/2026 1:43 PM EST,ReTo Eco-Solutions Reports First Half 2026 Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+143,RETO,fiscal.ai,12/07/2026 1:43 PM EST,"ReTo Eco-Solutions, Inc. Experiences Multiple Trading Halts",0.0,0.0,1.0,0.0,NEUTRAL
+144,RETO,fiscal.ai,12/07/2026 1:43 PM EST,ReTo Advances Brushless DC Water Pump Technology,0.0,0.0,1.0,0.0,NEUTRAL
+145,RETO,fiscal.ai,12/07/2026 1:43 PM EST,"ReTo Eco-Solutions, Inc. Announces 8-to-1 Share Consolidation",0.296,0.268,0.732,0.0,BULLISH
+146,RETO,fiscal.ai,12/07/2026 1:43 PM EST,"ReTo Eco-Solutions, Inc. Announces 20-to-1 Reverse Stock Split",0.0,0.0,1.0,0.0,NEUTRAL
+147,RETO,fiscal.ai,12/07/2026 1:43 PM EST,"ReTo Eco-Solutions, Inc. Closes $15.0 Million Registered Direct Offering",0.0,0.0,1.0,0.0,NEUTRAL
+148,RETO,fiscal.ai,12/07/2026 1:43 PM EST,"ReTo Eco-Solutions, Inc. Announces Pricing of $15 Million Registered Direct Offering",0.0,0.0,1.0,0.0,NEUTRAL
+149,AZI,fiscal.ai,12/07/2026 1:43 PM EST,Autozi Launches Strategic Acquisition of Zhongka Supply Chain,0.0,0.0,1.0,0.0,NEUTRAL
+150,AZI,fiscal.ai,12/07/2026 1:43 PM EST,Autozi Internet Technology (Global) Ltd. Announces Closing of $12.75 Million Senior Secured Convertible Notes Offering,0.4019,0.162,0.838,0.0,BULLISH
+151,AZI,fiscal.ai,12/07/2026 1:43 PM EST,Autozi Internet Technology (Global) Ltd. Pursues Additional Financing Opportunities,0.3818,0.245,0.755,0.0,BULLISH
+152,AZI,fiscal.ai,12/07/2026 1:43 PM EST,Autozi Internet Technology (Global) Ltd. Secures $30 Million Investment,0.3182,0.223,0.777,0.0,BULLISH
+153,AZI,fiscal.ai,12/07/2026 1:43 PM EST,Autozi Internet Technology (Global) Ltd. Executes 1-for-10 Reverse Stock Split,0.0,0.0,1.0,0.0,NEUTRAL
+154,AZI,fiscal.ai,12/07/2026 1:43 PM EST,Autozi Internet Technology (Global) Ltd. Subsidiary Intends to Acquire SpaceX Economic Exposure,0.0,0.0,1.0,0.0,NEUTRAL
+155,AZI,fiscal.ai,12/07/2026 1:43 PM EST,Autozi Internet Technology (Global) Ltd. Reports First Half Fiscal Year 2026 Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+156,CRWV,fiscal.ai,12/07/2026 1:43 PM EST,CoreWeave Announces $3 Billion Equity Offering and Reaffirms 2026 Revenue Guidance,0.0,0.0,1.0,0.0,NEUTRAL
+157,CRWV,fiscal.ai,12/07/2026 1:43 PM EST,CoreWeave CFO to Present at Nasdaq's 55th Annual London Investor Conference,0.0,0.0,1.0,0.0,NEUTRAL
+158,CRWV,fiscal.ai,12/07/2026 1:43 PM EST,CoreWeave Secures $4.3 Billion Project Loan Backed by Meta Contract,0.34,0.298,0.702,0.0,BULLISH
+159,CRWV,fiscal.ai,12/07/2026 1:43 PM EST,CoreWeave Selected to Power Qureight's Medical Imaging AI Foundation Model,0.0,0.0,1.0,0.0,NEUTRAL
+160,CRWV,fiscal.ai,12/07/2026 1:43 PM EST,CoreWeave's Banks to Sell $4.5 Billion Loan Secured by GPUs for Meta,0.0258,0.176,0.654,0.17,NEUTRAL
+161,CRWV,fiscal.ai,12/07/2026 1:43 PM EST,CoreWeave Credit Default Swap Spreads Reach Distressed Levels,-0.0258,0.322,0.435,0.243,NEUTRAL
+162,CRWV,fiscal.ai,12/07/2026 1:43 PM EST,Citizens Analyst Reiterates Market Outperform Rating on CoreWeave,0.5574,0.34,0.66,0.0,BULLISH
+163,CRWV,fiscal.ai,12/07/2026 1:43 PM EST,Runway Partners with CoreWeave to Power Next-Generation Video Models,0.0,0.0,1.0,0.0,NEUTRAL
+164,AAL,fiscal.ai,12/07/2026 1:43 PM EST,Anglo American Completes Sale of Steelmaking Coal Business,0.0,0.0,1.0,0.0,NEUTRAL
+165,AAL,fiscal.ai,12/07/2026 1:43 PM EST,Berenberg Updates Valuation Model for Anglo American Following Coal Business Sale,0.0,0.0,1.0,0.0,NEUTRAL
+166,AAL,fiscal.ai,12/07/2026 1:43 PM EST,American Airlines Facilitates Annual Snowball Express Holiday Program,0.4019,0.278,0.722,0.0,BULLISH
+167,AAL,fiscal.ai,12/07/2026 1:43 PM EST,Naples Airport Launches New Service with American Airlines,0.0,0.0,1.0,0.0,NEUTRAL
+168,AAL,fiscal.ai,12/07/2026 1:43 PM EST,Chilean Regulator Orders Anglo American to Curb Los Bronces Discharges,0.0,0.0,1.0,0.0,NEUTRAL
+169,AAL,fiscal.ai,12/07/2026 1:43 PM EST,Anglo American Reports Water Discharge Incident at Chile Mine,0.0,0.0,1.0,0.0,NEUTRAL
+170,AAL,fiscal.ai,12/07/2026 1:43 PM EST,MMG Reportedly Mulls Stake Sale to Win EU Nod for Anglo American Nickel Mine Deal,0.5859,0.213,0.787,0.0,BULLISH
+171,AAL,fiscal.ai,12/07/2026 1:43 PM EST,American Airlines Reports Peak Holiday Travel Volume,0.4019,0.31,0.69,0.0,BULLISH
+172,NVDL,Market Feed,12/07/2026 1:43 PM EST,NVDL trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+173,NVDL,Market Feed,12/07/2026 1:43 PM EST,NVDL volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+174,SQQQ,Market Feed,12/07/2026 1:43 PM EST,SQQQ trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+175,SQQQ,Market Feed,12/07/2026 1:43 PM EST,SQQQ volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+176,PPBT,fiscal.ai,12/07/2026 1:43 PM EST,Purple Biotech Presents Preclinical Data on IM1240 at EORTC-NCI-AACR Symposium,0.0,0.0,1.0,0.0,NEUTRAL
+177,PPBT,fiscal.ai,12/07/2026 1:43 PM EST,Purple Biotech Reports Third Quarter 2026 Financial Results and Provides Business Update,0.0,0.0,1.0,0.0,NEUTRAL
+178,PPBT,fiscal.ai,12/07/2026 1:43 PM EST,Purple Biotech Announces IM1240 Abstract Selected for Oral Presentation at the 38th EORTC-NCI-AACR Symposium,0.0,0.0,1.0,0.0,NEUTRAL
+179,PPBT,fiscal.ai,12/07/2026 1:43 PM EST,Purple Biotech Receives U.S. Patent Allowance for CAPTN-3 Platform,0.0,0.0,1.0,0.0,NEUTRAL
+180,PPBT,fiscal.ai,12/07/2026 1:43 PM EST,Purple Biotech Reports Second Quarter 2026 Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+181,PPBT,fiscal.ai,12/07/2026 1:43 PM EST,Purple Biotech Ltd. Executes 1-for-10 Reverse Stock Split,0.0,0.0,1.0,0.0,NEUTRAL
+182,PPBT,fiscal.ai,12/07/2026 1:43 PM EST,Purple Biotech Presents New Preclinical Data for IM1240 at EACR 2026,0.0,0.0,1.0,0.0,NEUTRAL
+183,NU,fiscal.ai,12/07/2026 1:43 PM EST,Nubank Releases 'Tempo é dinheiro' Research on Small Business Challenges,0.0772,0.126,0.874,0.0,BULLISH
+184,NU,fiscal.ai,12/07/2026 1:43 PM EST,Patria Investimentos Acquires Majority Stake in Nubank's Headquarters,0.0,0.0,1.0,0.0,NEUTRAL
+185,NU,fiscal.ai,12/07/2026 1:43 PM EST,Sandy & Junior Announce Residency at Nubank Parque,0.0,0.0,1.0,0.0,NEUTRAL
+186,NU,fiscal.ai,12/07/2026 1:43 PM EST,Nubank Receives Official Recognition as a Bank in Brazil,0.0,0.0,1.0,0.0,NEUTRAL
+187,NU,fiscal.ai,12/07/2026 1:43 PM EST,Nu Holdings Ltd. Reports Q3 2026 Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+188,NU,fiscal.ai,12/07/2026 1:43 PM EST,Nubank Launches 'Street Mode' Security Feature,0.34,0.324,0.676,0.0,BULLISH
+189,NU,fiscal.ai,12/07/2026 1:43 PM EST,Nubank Maintains Leadership Position in Brazilian Financial Market Survey,0.0,0.0,1.0,0.0,NEUTRAL
+190,NU,fiscal.ai,12/07/2026 1:43 PM EST,Nubank Halts Some Crypto Transactions,0.0,0.0,1.0,0.0,NEUTRAL
+191,NOK,fiscal.ai,12/07/2026 1:43 PM EST,Bell and Nokia Complete 5G Call Using AI-RAN Technology,0.2263,0.192,0.808,0.0,BULLISH
+192,NOK,fiscal.ai,12/07/2026 1:43 PM EST,"Nokia, NVIDIA, and T-Mobile Deploy Physical AI Applications on 5G AI-RAN",0.0,0.0,1.0,0.0,NEUTRAL
+193,NOK,fiscal.ai,12/07/2026 1:43 PM EST,Nokia Selected by Neysa Networks for Data Center Networking Infrastructure,0.0,0.0,1.0,0.0,NEUTRAL
+194,NOK,fiscal.ai,12/07/2026 1:43 PM EST,Nokia and Utility Connect Sign Multi-Year Agreement to Modernize Netherlands Critical Networks,0.2263,0.206,0.645,0.148,BULLISH
+195,NOK,fiscal.ai,12/07/2026 1:43 PM EST,Nokia Places Additional Orders for AI Photonics Systems with Aixtron,0.0,0.0,1.0,0.0,NEUTRAL
+196,NOK,fiscal.ai,12/07/2026 1:43 PM EST,VodafoneThree Partners with Nokia and NVIDIA for UK AI-RAN Trials,0.0,0.0,1.0,0.0,NEUTRAL
+197,NOK,fiscal.ai,12/07/2026 1:43 PM EST,Dell'Oro Group Reports Nokia's Continued Leadership in Mobile Core and Optical Transport Markets,0.0,0.0,1.0,0.0,NEUTRAL
+198,NOK,fiscal.ai,12/07/2026 1:43 PM EST,AlphaValue/Baader Europe Upgrades Nokia to Buy,0.7269,0.604,0.396,0.0,BULLISH
+199,JDZG,fiscal.ai,12/07/2026 1:43 PM EST,JIADE LIMITED Enters into Securities Purchase Agreement for Registered Direct Offering,0.4151,0.337,0.499,0.164,BULLISH
+200,JDZG,fiscal.ai,12/07/2026 1:43 PM EST,JIADE LIMITED Announces Closing of $1.2 Million Registered Direct Offering,-0.3885,0.0,0.774,0.226,BEARISH
+201,JDZG,fiscal.ai,12/07/2026 1:43 PM EST,Jiade Limited Executes 1-for-10 Reverse Stock Split,-0.2263,0.0,0.759,0.241,BEARISH
+202,JDZG,fiscal.ai,12/07/2026 1:43 PM EST,Jiade Limited Announces Resumption of Trading on Nasdaq,-0.2263,0.0,0.787,0.213,BEARISH
+203,JDZG,fiscal.ai,12/07/2026 1:43 PM EST,Nasdaq Halts Trading in JIADE LIMITED,-0.3885,0.0,0.655,0.345,BEARISH
+204,JDZG,fiscal.ai,12/07/2026 1:43 PM EST,JIADE LIMITED Completes Additional $8.64 Million Registered Direct Offering,-0.3885,0.0,0.752,0.248,BEARISH
+205,JDZG,fiscal.ai,12/07/2026 1:43 PM EST,JIADE LIMITED Announces 1-for-10 Reverse Stock Split,-0.3885,0.0,0.695,0.305,BEARISH
+206,IREN,fiscal.ai,12/07/2026 1:43 PM EST,Blue Owl Managed Funds Lead $2.4 Billion AI Factory Financing for IREN,0.0,0.0,1.0,0.0,NEUTRAL
+207,IREN,fiscal.ai,12/07/2026 1:43 PM EST,IREN Releases FY26 Results Presentation,0.0,0.0,1.0,0.0,NEUTRAL
+208,IREN,fiscal.ai,12/07/2026 1:43 PM EST,IREN Limited Raises Year-End AI Cloud ARR Target to Over $4 Billion,0.296,0.207,0.667,0.127,BULLISH
+209,IREN,fiscal.ai,12/07/2026 1:43 PM EST,B. Riley Securities Raises Price Target on IREN to $96,0.6486,0.398,0.602,0.0,BULLISH
+210,IREN,fiscal.ai,12/07/2026 1:43 PM EST,IREN Announces Plans for 800MW AI Data Center in South Australia,0.0,0.0,1.0,0.0,NEUTRAL
+211,IREN,fiscal.ai,12/07/2026 1:43 PM EST,IREN Enters $1.6 Billion Agreement with Dell for Nvidia Blackwell Systems,0.4939,0.242,0.758,0.0,BULLISH
+212,IREN,fiscal.ai,12/07/2026 1:43 PM EST,"IREN Secures Five-Year, $9.7 Billion Capacity Agreement with Microsoft",0.6705,0.44,0.56,0.0,BULLISH
+213,IREN,fiscal.ai,12/07/2026 1:43 PM EST,IREN Secures $2.1 Billion Right-to-Invest Agreement for AI Infrastructure,0.6705,0.44,0.56,0.0,BULLISH
+214,HL,fiscal.ai,12/07/2026 1:43 PM EST,Analyst Actions for Hecla Mining,0.0,0.0,1.0,0.0,NEUTRAL
+215,HL,fiscal.ai,12/07/2026 1:43 PM EST,Hecla Mining Enters Tailings Supply Agreement for Greens Creek Mine,0.4939,0.262,0.738,0.0,BULLISH
+216,HL,fiscal.ai,12/07/2026 1:43 PM EST,Hecla Mining Company Announces Redemption of Series B Cumulative Convertible Preferred Stock,0.0,0.0,1.0,0.0,NEUTRAL
+217,HL,fiscal.ai,12/07/2026 1:43 PM EST,Hecla Mining Reports Q3 2026 Financial Results and Raises Silver Output Forecast,0.4767,0.22,0.78,0.0,BULLISH
+218,HL,fiscal.ai,12/07/2026 1:43 PM EST,Analyst Rating Update for Hecla Mining,0.0,0.0,1.0,0.0,NEUTRAL
+219,HL,fiscal.ai,12/07/2026 1:43 PM EST,Hecla Mining Appoints Dale Andres to Board of Directors,0.0,0.0,1.0,0.0,NEUTRAL
+220,HL,fiscal.ai,12/07/2026 1:43 PM EST,Hecla Mining Reports Third Quarter 2026 Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+221,HL,fiscal.ai,12/07/2026 1:43 PM EST,Hecla Mining Company Schedules Q3 2026 Earnings Release,0.0,0.0,1.0,0.0,NEUTRAL
+222,PLUG,fiscal.ai,12/07/2026 1:43 PM EST,"Plug Power CEO Jose Luis Crespo Purchases 100,000 Shares",0.296,0.216,0.784,0.0,BULLISH
+223,PLUG,fiscal.ai,12/07/2026 1:43 PM EST,Andy Marsh Named Board Chair of Fuel Cell & Hydrogen Energy Association for 2027,0.2732,0.139,0.861,0.0,BULLISH
+224,PLUG,fiscal.ai,12/07/2026 1:43 PM EST,UBS Adjusts Price Target on Plug Power to $1.15 From $4,0.0,0.0,1.0,0.0,NEUTRAL
+225,PLUG,fiscal.ai,12/07/2026 1:43 PM EST,Analysts Adjust Price Targets for Plug Power,0.0,0.0,1.0,0.0,NEUTRAL
+226,PLUG,fiscal.ai,12/07/2026 1:43 PM EST,Plug Power Hosts Eighth Annual Symposium on Energy Security,0.5423,0.391,0.609,0.0,BULLISH
+227,PLUG,fiscal.ai,12/07/2026 1:43 PM EST,Avina Clean Hydrogen Facility Operational with Plug Power Electrolyzer,0.4019,0.252,0.748,0.0,BULLISH
+228,PLUG,fiscal.ai,12/07/2026 1:43 PM EST,Plug Power Launches GenEco™ Scale Integrated Electrolyzer Plant Offering,0.0,0.0,1.0,0.0,NEUTRAL
+229,PLUG,fiscal.ai,12/07/2026 1:43 PM EST,"Plug Power Executive Benjamin Haycraft Sells 13,312 Shares",0.296,0.239,0.761,0.0,BULLISH
+230,NIO,fiscal.ai,12/07/2026 1:43 PM EST,Macquarie Analysts Cut NIO Price Target,-0.4404,0.0,0.633,0.367,BEARISH
+231,NIO,fiscal.ai,12/07/2026 1:43 PM EST,Nordic Iron Ore Adds Second Swedish Iron Ore Project to Cargill Offtake Deal,0.0,0.0,1.0,0.0,NEUTRAL
+232,NIO,fiscal.ai,12/07/2026 1:43 PM EST,NIO Inc. Reports November 2026 Vehicle Deliveries,0.0,0.0,1.0,0.0,NEUTRAL
+233,NIO,fiscal.ai,12/07/2026 1:43 PM EST,NIO Expands Battery Swapping Network with New Milestone,0.1027,0.167,0.833,0.0,BULLISH
+234,NIO,fiscal.ai,12/07/2026 1:43 PM EST,NIO Founder Li Bin Responds to 'Fast-Track Car' Criticism,-0.4404,0.0,0.734,0.266,BEARISH
+235,NIO,fiscal.ai,12/07/2026 1:43 PM EST,"NIO's Firefly Brand Reaches 100,000 Cumulative Deliveries",0.0516,0.167,0.833,0.0,BULLISH
+236,NIO,fiscal.ai,12/07/2026 1:43 PM EST,"NIO Hosts 2026 Innovation Technology Day, Outlines AI-Native Strategy and Energy Growth Targets",0.743,0.422,0.578,0.0,BULLISH
+237,NIO,fiscal.ai,12/07/2026 1:43 PM EST,NIO Announces NIO Day 2026 to be Held in Wuhan,0.0,0.0,1.0,0.0,NEUTRAL
+238,IONQ,fiscal.ai,12/07/2026 1:43 PM EST,IonQ Selected for UK's ProQure National Quantum Computing Program,0.0,0.0,1.0,0.0,NEUTRAL
+239,IONQ,fiscal.ai,12/07/2026 1:43 PM EST,IonQ and C-DAC Sign Memorandum of Understanding to Advance Quantum Technologies in India,0.0,0.0,1.0,0.0,NEUTRAL
+240,IONQ,fiscal.ai,12/07/2026 1:43 PM EST,IonQ Appoints Leslie Kershaw as Chief Information Security Officer and SVP of IT,0.34,0.167,0.833,0.0,BULLISH
+241,IONQ,fiscal.ai,12/07/2026 1:43 PM EST,IonQ and IDEMIA Secure Transactions Validate Quantum Key Distribution Interoperability,0.5994,0.38,0.62,0.0,BULLISH
+242,IONQ,fiscal.ai,12/07/2026 1:43 PM EST,Quantum X Labs Validates Qatacomb Cybersecurity Technology Using IonQ Infrastructure,0.34,0.211,0.789,0.0,BULLISH
+243,IONQ,fiscal.ai,12/07/2026 1:43 PM EST,IonQ Receives Positive Analyst Outlook Following Strong Q3 Performance and Commercial Progress,0.8658,0.519,0.481,0.0,BULLISH
+244,IONQ,fiscal.ai,12/07/2026 1:43 PM EST,IonQ Files for Resale Offering of Up to 34.6 Million Shares,0.296,0.18,0.82,0.0,BULLISH
+245,IONQ,fiscal.ai,12/07/2026 1:43 PM EST,IonQ Announces Executive Leadership Changes,0.0,0.0,1.0,0.0,NEUTRAL
+246,SOFI,fiscal.ai,12/07/2026 1:43 PM EST,"Goldman Sachs Maintains SoFi Technologies With Hold Rating, Cuts Target Price to $16",-0.4404,0.0,0.805,0.195,BEARISH
+247,SOFI,fiscal.ai,12/07/2026 1:43 PM EST,SiriusXM and TMRW Sports Extend Agreement for TGL Presented by SoFi,0.5994,0.353,0.647,0.0,BULLISH
+248,SOFI,fiscal.ai,12/07/2026 1:43 PM EST,Rothschild & Co Redburn Initiates Coverage of SoFi Technologies with Hold Rating,0.0,0.0,1.0,0.0,NEUTRAL
+249,SOFI,fiscal.ai,12/07/2026 1:43 PM EST,UBS Maintains Hold Rating and $22 Price Target for SoFi Technologies,0.0,0.0,1.0,0.0,NEUTRAL
+250,SOFI,fiscal.ai,12/07/2026 1:43 PM EST,TGL Presented by SoFi and Full Swing Launch Virtual Competition Holes,0.0,0.0,1.0,0.0,NEUTRAL
+251,SOFI,fiscal.ai,12/07/2026 1:43 PM EST,SoFi Releases National Survey on Homebuyer Challenges and Sentiment,0.0772,0.14,0.86,0.0,BULLISH
+252,SOFI,fiscal.ai,12/07/2026 1:43 PM EST,SoFi Releases National Report on Cryptocurrency Trends,0.0,0.0,1.0,0.0,NEUTRAL
+253,SOFI,fiscal.ai,12/07/2026 1:43 PM EST,SoFi Named as Broker-Dealer for Anthropic IPO,0.0,0.0,1.0,0.0,NEUTRAL
+254,NVD,Market Feed,12/07/2026 1:43 PM EST,NVD trading momentum & options flow watch,0.0,0.0,1.0,0.0,NEUTRAL
+255,NVD,Market Feed,12/07/2026 1:43 PM EST,NVD volatility & intraday range setup,0.0,0.0,1.0,0.0,NEUTRAL
+256,STLA,fiscal.ai,12/07/2026 1:43 PM EST,Stellantis to Reduce Production at Mirafiori Plant to Single Shift,0.0,0.0,1.0,0.0,NEUTRAL
+257,STLA,fiscal.ai,12/07/2026 1:43 PM EST,Stellantis Warns of Potential Third Shift Cut at Windsor Assembly Plant,-0.5106,0.0,0.677,0.323,BEARISH
+258,STLA,fiscal.ai,12/07/2026 1:43 PM EST,Stellantis Shareholders Reaffirm Support for CEO and 2030 Strategy,0.4019,0.252,0.748,0.0,BULLISH
+259,STLA,fiscal.ai,12/07/2026 1:43 PM EST,Dodge Announces Return to NASCAR Cup Series with New Charger SRT,0.0,0.0,1.0,0.0,NEUTRAL
+260,STLA,fiscal.ai,12/07/2026 1:43 PM EST,Morgan Stanley Lowers Price Target for Stellantis,-0.128,0.0,0.8,0.2,BEARISH
+261,STLA,fiscal.ai,12/07/2026 1:43 PM EST,Stellantis Explores Sharing German Factory with Chinese Automaker,0.4215,0.286,0.714,0.0,BULLISH
+262,STLA,fiscal.ai,12/07/2026 1:43 PM EST,NHTSA Reviews Alleged Brake Defect in Jeep Grand Cherokee,0.1531,0.242,0.565,0.194,BULLISH
+263,STLA,fiscal.ai,12/07/2026 1:43 PM EST,UBS Downgrades Stellantis to Sell,-0.3818,0.0,0.606,0.394,BEARISH
+264,MARA,fiscal.ai,12/07/2026 1:43 PM EST,"MARA Holdings, Inc. Completes Acquisition of Long Ridge Energy and Financing",0.2732,0.174,0.826,0.0,BULLISH
+265,MARA,fiscal.ai,12/07/2026 1:43 PM EST,"MARA Holdings, Inc. Completes Acquisition of Long Ridge Energy & Power LLC",0.2732,0.16,0.84,0.0,BULLISH
+266,MARA,fiscal.ai,12/07/2026 1:43 PM EST,"MARA Holdings, Inc. Selects Anchorage Digital Bank as Bitcoin Custodian",0.0,0.0,1.0,0.0,NEUTRAL
+267,MARA,fiscal.ai,12/07/2026 1:43 PM EST,"MARA Holdings, Inc. Prices $185 Million in New Debt for Power Plant Acquisition",-0.3612,0.0,0.828,0.172,BEARISH
+268,MARA,fiscal.ai,12/07/2026 1:43 PM EST,"Piper Sandler Maintains Buy Rating on MARA Holdings, Adjusts Price Target",0.3818,0.206,0.794,0.0,BULLISH
+269,MARA,fiscal.ai,12/07/2026 1:43 PM EST,Macquarie Adjusts MARA Holdings Price Target to $20 from $26,0.0,0.0,1.0,0.0,NEUTRAL
+270,MARA,fiscal.ai,12/07/2026 1:43 PM EST,Rosenblatt Securities Adjusts MARA Holdings Price Target,0.296,0.268,0.732,0.0,BULLISH
+271,MARA,fiscal.ai,12/07/2026 1:43 PM EST,"MARA Holdings, Inc. Announces Third Quarter 2026 Financial Results",0.0,0.0,1.0,0.0,NEUTRAL
+272,CORD,fiscal.ai,12/07/2026 1:43 PM EST,Corilis Digital Infrastructure Reports First-Half Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+273,CORD,fiscal.ai,12/07/2026 1:43 PM EST,Corilis Digital Infrastructure Limited Announces Interim Results Publication Date,-0.2263,0.0,0.808,0.192,BEARISH
+274,CORD,fiscal.ai,12/07/2026 1:43 PM EST,Cordiant Digital Infrastructure Limited Changes Name to Corilis Digital Infrastructure Limited,-0.4215,0.0,0.703,0.297,BEARISH
+275,CORD,fiscal.ai,12/07/2026 1:43 PM EST,Cordiant Digital Infrastructure Limited Announces Result of Extraordinary General Meeting,-0.2263,0.0,0.826,0.174,BEARISH
+276,CORD,fiscal.ai,12/07/2026 1:43 PM EST,Cordiant Digital Infrastructure Limited Announces Proposed Name Change to Corilis Digital Infrastructure Limited,-0.4215,0.0,0.743,0.257,BEARISH
+277,CORD,fiscal.ai,12/07/2026 1:43 PM EST,Cordiant Digital Infrastructure Limited Announces Changes to Investment Management Structure,-0.2263,0.0,0.826,0.174,BEARISH
+278,CORD,fiscal.ai,12/07/2026 1:43 PM EST,Cordiant Digital Infrastructure Limited Reports First Quarter Trading Update,-0.2263,0.0,0.808,0.192,BEARISH
+279,CORD,fiscal.ai,12/07/2026 1:43 PM EST,State Street Corporation Discloses Holding in Cordiant Digital Infrastructure Ltd,0.0,0.0,1.0,0.0,NEUTRAL
+280,MSTR,fiscal.ai,12/07/2026 1:43 PM EST,Michael Saylor to Deliver Keynote at I20 Summit,0.0,0.0,1.0,0.0,NEUTRAL
+281,MSTR,fiscal.ai,12/07/2026 1:43 PM EST,Strategy Executive Chairman Michael Saylor Discusses Bitcoin's Bipartisan Political Status,0.0,0.0,1.0,0.0,NEUTRAL
+282,MSTR,fiscal.ai,12/07/2026 1:43 PM EST,Strategy Inc CFO Andrew Kang to Step Down,0.0,0.0,1.0,0.0,NEUTRAL
+283,MSTR,fiscal.ai,12/07/2026 1:43 PM EST,Strategy Inc Increases Preferred Stock Buyback Program to $3 Billion,0.4767,0.256,0.744,0.0,BULLISH
+284,MSTR,fiscal.ai,12/07/2026 1:43 PM EST,Strategy Inc Announces Bitcoin Acquisition and Stock Repurchase,0.0,0.0,1.0,0.0,NEUTRAL
+285,MSTR,fiscal.ai,12/07/2026 1:43 PM EST,Strategy Inc Announces Earnings Release Date and Live Video Webinar for Third Quarter 2026 Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+286,MSTR,fiscal.ai,12/07/2026 1:43 PM EST,Strategy Inc Increases Bitcoin Holdings and Repurchases Preferred Stock,0.0,0.0,1.0,0.0,NEUTRAL
+287,MSTR,fiscal.ai,12/07/2026 1:43 PM EST,Strategy CEO Phong Le Addresses Bank Pressure Regarding Bitcoin Holdings,-0.296,0.0,0.804,0.196,BEARISH
+288,OPEN,fiscal.ai,12/07/2026 1:43 PM EST,Opendoor Technologies Announces Potential $300 Million At-the-Market Equity Offering,0.0,0.0,1.0,0.0,NEUTRAL
+289,OPEN,fiscal.ai,12/07/2026 1:43 PM EST,Opendoor Technologies Inc. Independent Director Purchases Shares,0.296,0.268,0.732,0.0,BULLISH
+290,OPEN,fiscal.ai,12/07/2026 1:43 PM EST,Opendoor Confirms Ongoing Collaboration with Fractional Homeownership Firm Ownify,0.0,0.0,1.0,0.0,NEUTRAL
+291,OPEN,fiscal.ai,12/07/2026 1:43 PM EST,Opendoor Integrates Real Estate Services with AI Agent Platform Muse,0.0,0.0,1.0,0.0,NEUTRAL
+292,OPEN,fiscal.ai,12/07/2026 1:43 PM EST,FSBO.com Announces Strategic Integration with Opendoor,0.0,0.0,1.0,0.0,NEUTRAL
+293,OPEN,fiscal.ai,12/07/2026 1:43 PM EST,"Morgan Stanley Maintains Opendoor Technologies With Hold Rating, Lowers Price Target",-0.128,0.0,0.87,0.13,BEARISH
+294,OPEN,fiscal.ai,12/07/2026 1:43 PM EST,Deutsche Bank Cuts Price Target on Opendoor Technologies to $1.60 From $4.25,-0.4404,0.0,0.791,0.209,BEARISH
+295,OPEN,fiscal.ai,12/07/2026 1:43 PM EST,Goldman Sachs Initiates Coverage on Opendoor Technologies with Sell Rating,-0.3818,0.0,0.776,0.224,BEARISH
+296,PATH,fiscal.ai,12/07/2026 1:43 PM EST,Multiple Financial Institutions Adjust Price Targets on UiPath Following Q3 Earnings,0.0,0.0,1.0,0.0,NEUTRAL
+297,PATH,fiscal.ai,12/07/2026 1:43 PM EST,Truist Securities Adjusts Price Target on UiPath to $10 From $14,0.296,0.18,0.82,0.0,BULLISH
+298,PATH,fiscal.ai,12/07/2026 1:43 PM EST,UiPath Reports Q3 Fiscal 2027 Financial Results,0.0,0.0,1.0,0.0,NEUTRAL
+299,PATH,fiscal.ai,12/07/2026 1:43 PM EST,UiPath Shares Decline Following Q3 Fiscal 2027 Revenue Guidance Miss,-0.3182,0.161,0.584,0.255,BEARISH
+300,PATH,fiscal.ai,12/07/2026 1:43 PM EST,UiPath Releases 'The Context Gap' Research on Decision-Making Costs,0.0,0.0,1.0,0.0,NEUTRAL

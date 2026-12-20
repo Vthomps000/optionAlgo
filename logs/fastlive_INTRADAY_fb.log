@@ -1,0 +1,3 @@
+[LEDGER AUDIT] Loaded 0 tickers into TICKER_LEDGER_WR (min_closed=5)
+[FAST LIVE V5] Loaded ML + 600 VADER from cache/after_hours_20261219_064529PM.pkl (Saved: 12/19/2026 6:45 PM EST | AFTER_HOURS | PRE-ORB (live prices/ORB/chains refreshed now)).
+Guardrail Blocked Cards -> IV/pricing mismatch: 1, bad target (below ask): 1178, broken Greeks: 18

@@ -1,0 +1,10 @@
+[LEDGER AUDIT] Loaded 0 tickers into TICKER_LEDGER_WR (min_closed=5)
+[FAST LIVE V5] Loaded ML + 600 VADER from cache/after_hours_20261219_064529PM.pkl (Saved: 12/19/2026 6:45 PM EST | AFTER_HOURS | PRE-ORB (live prices/ORB/chains refreshed now)).
+Guardrail Blocked Cards -> IV/pricing mismatch: 1, bad target (below ask): 769, broken Greeks: 18, theta exceeds option price: 12
+Run-Time Mode (12/19/2026 8:01 PM EST) [v19_no0dte_v5]: After-Hours / Weekend Closed
+Auto-Filter Mode: FAST LIVE (44.5s) | No contracts passed strict confirmation (`only_confirmed=True`: ORB+VWAP+SPY+QQQ + ML rank >= 1).
+Saved extended-hours 5m cache (1380 bars, prepost=True): ant_ext_hours_intraday_20261219_080142PM.csv
+Saved Top 60 Tickets CSV: fast_live_fidelity_tickets_v19_no0dte_v5_after_hours_20261219_080142PM.csv
+PDF Generated (0 Highest-Grossing Contracts + 600 VADER Articles) -> fast_live_options_v19_no0dte_v5_after_hours_20261219_080142PM.pdf
+
+No option contracts passed current filters (FAST LIVE (44.5s) | No contracts passed strict confirmation (`only_confirmed=True`: ORB+VWAP+SPY+QQQ + ML rank >= 1).).

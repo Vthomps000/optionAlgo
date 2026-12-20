@@ -1,0 +1,20 @@
+{
+  "schema_ver": "v10_ml_oof_cal",
+  "target_col": "target_tb",
+  "feature_set": "pruned",
+  "cal_method": "isotonic",
+  "horizon": 10,
+  "holdout_rows": 2398,
+  "holdout_brier": 0.25034333569940076,
+  "holdout_logloss": 0.6938388398660852,
+  "holdout_hc_coverage": 0.009591326105087573,
+  "holdout_hc_precision": 0.5,
+  "weights": {
+    "gb": 0.1464573428518806,
+    "rf": 0.16338260476411662,
+    "et": 0.3040068741194677,
+    "mlp": 0.15455704565928471,
+    "lr": 0.10750805915322903,
+    "xgb": 0.12408807345202133
+  }
+}
