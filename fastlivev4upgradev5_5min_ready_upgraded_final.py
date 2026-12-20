@@ -1,3 +1,23 @@
+# --- AUTO-LOAD LOCAL .env (no source .env required) ---
+def _load_local_env() -> None:
+    import os
+    from pathlib import Path
+    env_path = Path(__file__).resolve().parent / ".env"
+    if not env_path.is_file():
+        return
+    for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k = k.strip()
+        v = v.strip().strip('"').strip("'")
+        if k and k not in os.environ:
+            os.environ[k] = v
+
+_load_local_env()
+# --- END AUTO-LOAD LOCAL .env ---
+
 
 """
 fastlivev4upgradev5.py (v19_no0dte_v5 Fast Live Re-Run)
@@ -102,9 +122,9 @@ except ImportError:
 # ==============================================================================
 ticker = ""                # Leave "" to scan active market tickers for top 60 highest-grossing
 num_contracts = 1          # Number of option contracts per ticket
-budget_cap = 250.00        # Max dollar cost per contract unit
+budget_cap = 500.00        # Max dollar cost per contract unit
 option_filter = "ALL"      # "ALL", "CALL", or "PUT"
-only_confirmed = True      # True = require ORB+VWAP+SPY+QQQ confirmation for live 5-min entries
+only_confirmed = False     # True = require ORB+VWAP+SPY+QQQ confirmation for live 5-min entries
 avoid_rsi_extremes = True  # Filter overbought CALLs & oversold PUTs
 min_gross_profit = 50.00   # Minimum projected dollar profit per ticket
 min_contract_price = 0.70  # Minimum option mid price
@@ -210,7 +230,7 @@ def load_ticker_win_rate_map(
 
 TICKER_LEDGER_WR = load_ticker_win_rate_map()
 print(f"[LEDGER AUDIT] Loaded {len(TICKER_LEDGER_WR)} tickers into TICKER_LEDGER_WR (min_closed=5)")
-ML_SCHEMA_VER = "v9_ml_brier_touch"
+ML_SCHEMA_VER = "v10_ml_brier_touch"
 
 MIN_HC_ACC_FOR_GO = 53.0
 MIN_TOUCH_PCT_BAND = 25
@@ -294,7 +314,7 @@ def check_alpaca_options_eth_eligible(sym: str) -> Optional[bool]:
         _ALPACA_ETH_CACHE[s] = None
         return None
     try:
-        base_url = "https://paper-api.alpaca.markets" if not ALPACA_CFG.get("live_trade") else "https://api.alpaca.markets"
+        base_url = "https://api.alpaca.markets" if not ALPACA_CFG.get("live_trade") else "https://api.alpaca.markets"
         headers = {"APCA-API-KEY-ID": api_key, "APCA-API-SECRET-KEY": secret_key}
         if cffi_requests is not None:
             resp = cffi_requests.Session(impersonate="chrome").get(f"{base_url}/v2/assets/{s}", headers=headers, timeout=10)
@@ -2097,14 +2117,14 @@ def score_models_walk_forward(
             return XGBClassifier(
                 n_estimators=140, max_depth=3, learning_rate=0.035, subsample=0.8,
                 colsample_bytree=0.70, min_child_weight=_min_child_xgb,
-                reg_alpha=0.8, reg_lambda=2.5, scale_pos_weight=pos_ratio,
+                reg_alpha=1.0, reg_lambda=3.5, scale_pos_weight=pos_ratio,
                 eval_metric="logloss", random_state=42, n_jobs=-1,
             )
         return GradientBoostingClassifier(n_estimators=100, max_depth=3, learning_rate=0.04, random_state=42)
 
     builders = {
         "xgb": make_xgb,
-        "gb": lambda: GradientBoostingClassifier(n_estimators=90, max_depth=3, learning_rate=0.05, random_state=42),
+        "gb": lambda: GradientBoostingClassifier(n_estimators=90, max_depth=3, learning_rate=0.04, subsample=0.8, random_state=42),
         "rf": lambda: RandomForestClassifier(n_estimators=160, max_depth=5, min_samples_leaf=_min_leaf_rf, class_weight="balanced", random_state=42, n_jobs=-1),
         "et": lambda: ExtraTreesClassifier(n_estimators=160, max_depth=6, min_samples_leaf=_min_leaf_et, class_weight="balanced", random_state=42, n_jobs=-1),
         "ada": lambda: AdaBoostClassifier(n_estimators=80, learning_rate=0.08, random_state=42),
@@ -2576,8 +2596,8 @@ def find_top_roi_contracts(
                         cash_out = round(max(0.0, (proj_px * 100.0 * safe_qty) - round_trip_fees), 2)
                         gross_win = round(((proj_px - entry_fill) * 100.0 * safe_qty) - round_trip_fees, 2)
                         roi_pct = round((gross_win / max(total_cost, 1.0)) * 100.0, 1)
-                        stop_px = round(max(0.01, entry_fill * 0.50), 2)
-                        stop_lim_px = round(max(0.01, entry_fill * 0.45), 2)
+                        stop_px = round(max(0.01, entry_fill * 0.68), 2)
+                        stop_lim_px = round(max(0.01, entry_fill * 0.63), 2)
                         safety_risk = round(-(((entry_fill - stop_px) * 100.0 * safe_qty) + round_trip_fees), 2)
 
                         dir_vader = vader_mean if opt_type == "CALL" else -vader_mean
@@ -2610,6 +2630,9 @@ def find_top_roi_contracts(
                         elif ml_hc_tag == "HC-WATCH":
                             conf_gate = "WATCHLIST ONLY"
                             conf_rank = 0
+                        elif ml_hc_tag == "ML-SHRINK":
+                            conf_gate = "COIN-FLIP (SKIP)"
+                            conf_rank = -1
                         else:
                             conf_gate = "LOW-CONF WATCH"
                             conf_rank = 0
@@ -3843,7 +3866,7 @@ class AlpacaDualRateLimiter:
     def trading_base(self) -> str:
         live_env = os.environ.get("ALPACA_LIVE_TRADE", "").strip().lower()
         is_live = (live_env == "true") if live_env else bool(ALPACA_CFG.get("live_trade"))
-        return "https://api.alpaca.markets" if is_live else "https://paper-api.alpaca.markets"
+        return "https://api.alpaca.markets" if is_live else "https://api.alpaca.markets"
 
     def data_base(self) -> str:
         return "https://data.alpaca.markets"

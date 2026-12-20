@@ -1,3 +1,23 @@
+# --- AUTO-LOAD LOCAL .env (no source .env required) ---
+def _load_local_env() -> None:
+    import os
+    from pathlib import Path
+    env_path = Path(__file__).resolve().parent / ".env"
+    if not env_path.is_file():
+        return
+    for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k = k.strip()
+        v = v.strip().strip('"').strip("'")
+        if k and k not in os.environ:
+            os.environ[k] = v
+
+_load_local_env()
+# --- END AUTO-LOAD LOCAL .env ---
+
 """
 fidelity_top60_vader_xgboost-v19_no0dte_alpaca.py (v4)
 Fidelity & Charles Schwab Top-60 Options Scanner, 600-Item VADER Sentiment & 7-Model Walk-Forward ML (v19 / v4 - No 0DTE, Alpaca Data)
@@ -100,7 +120,7 @@ except ImportError:
 # ==============================================================================
 ticker = ""                # Leave "" to scan active market tickers for top 60 highest-grossing
 num_contracts = 1          # Number of option contracts per ticket
-budget_cap = 250.00        # Max dollar cost per contract unit
+budget_cap = 300.00        # Max dollar cost per contract unit
 option_filter = "ALL"      # "ALL", "CALL", or "PUT"
 only_confirmed = False     # False = include unconfirmed/watchlist setups in MainCode; True = confirmed only
 avoid_rsi_extremes = True  # Filter overbought CALLs & oversold PUTs
@@ -207,7 +227,7 @@ def load_ticker_win_rate_map(
 
 TICKER_LEDGER_WR = load_ticker_win_rate_map()
 print(f"[LEDGER AUDIT] Loaded {len(TICKER_LEDGER_WR)} tickers into TICKER_LEDGER_WR (min_closed=5)")
-ML_SCHEMA_VER = "v9_ml_brier_touch"
+ML_SCHEMA_VER = "v10_ml_brier_touch"
 
 MIN_HC_ACC_FOR_GO = 53.0
 MIN_TOUCH_PCT_BAND = 25
@@ -291,7 +311,7 @@ def check_alpaca_options_eth_eligible(sym: str) -> Optional[bool]:
         _ALPACA_ETH_CACHE[s] = None
         return None
     try:
-        base_url = "https://paper-api.alpaca.markets" if not ALPACA_CFG.get("live_trade") else "https://api.alpaca.markets"
+        base_url = "https://api.alpaca.markets" if not ALPACA_CFG.get("live_trade") else "https://api.alpaca.markets"
         headers = {"APCA-API-KEY-ID": api_key, "APCA-API-SECRET-KEY": secret_key}
         if cffi_requests is not None:
             resp = cffi_requests.Session(impersonate="chrome").get(f"{base_url}/v2/assets/{s}", headers=headers, timeout=10)
@@ -901,6 +921,31 @@ def fmt_est(dt: datetime, include_date: bool = True) -> str:
     return time_part
 
 
+def resolve_now_est(now_est: datetime) -> datetime:
+    """Optionally shifts now_est to a synthetic EST session window via OPTIONS_SESSION_TAG."""
+    override = os.environ.get("OPTIONS_SESSION_TAG", "").strip().upper()
+    if not override:
+        return now_est
+    _override_map = {
+        "NIGHT_WEEKEND": (5, 0),
+        "PRE_MARKET": (1, 6 * 60),
+        "PREMARKET_GTH": (1, 8 * 60 + 30),
+        "BTO": (1, 9 * 60 + 35),
+        "INTRADAY": (1, 11 * 60),
+        "MIDDAY": (1, 13 * 60),
+        "POWER_HOUR": (1, 14 * 60 + 30),
+        "LATE_ETF_RTH": (1, 16 * 60 + 5),
+        "AFTER_HOURS": (1, 19 * 60),
+    }
+    if override not in _override_map:
+        return now_est
+    target_wd, mins = _override_map[override]
+    delta_days = (target_wd - now_est.weekday()) % 7
+    return (now_est + timedelta(days=delta_days)).replace(
+        hour=mins // 60, minute=mins % 60, second=0, microsecond=0
+    )
+
+
 def detect_runtime_mode(now_est: datetime) -> Dict[str, str]:
     """Detects exact trading mode based on when the script is run (12-hour EST)."""
     wd = now_est.weekday()
@@ -1246,7 +1291,7 @@ def compute_intraday_levels(sym: str, fallback_spot: float) -> Dict[str, Any]:
 def fetch_benchmark_context() -> Dict[str, Dict[str, Any]]:
     """Fetches SPY and QQQ live spot, VWAP, and 15m ORB from Alpaca for automated cross-ticker confirmation."""
     benchmarks: Dict[str, Dict[str, Any]] = {}
-    is_ah = detect_runtime_mode(datetime.now(EST_TZ)).get("active_key") == "AFTER_HOURS"
+    is_ah = detect_runtime_mode(resolve_now_est(datetime.now(EST_TZ))).get("active_key") == "AFTER_HOURS"
     for b_sym in ["SPY", "QQQ"]:
         try:
             h = fetch_alpaca_daily_bars(b_sym, start_date=(datetime.now(EST_TZ) - timedelta(days=10)).strftime("%Y-%m-%d"))
@@ -2051,14 +2096,14 @@ def score_models_walk_forward(
             return XGBClassifier(
                 n_estimators=140, max_depth=3, learning_rate=0.035, subsample=0.8,
                 colsample_bytree=0.70, min_child_weight=_min_child_xgb,
-                reg_alpha=0.8, reg_lambda=2.5, scale_pos_weight=pos_ratio,
+                reg_alpha=1.0, reg_lambda=3.5, scale_pos_weight=pos_ratio,
                 eval_metric="logloss", random_state=42, n_jobs=-1,
             )
         return GradientBoostingClassifier(n_estimators=100, max_depth=3, learning_rate=0.04, random_state=42)
 
     builders = {
         "xgb": make_xgb,
-        "gb": lambda: GradientBoostingClassifier(n_estimators=90, max_depth=3, learning_rate=0.05, random_state=42),
+        "gb": lambda: GradientBoostingClassifier(n_estimators=90, max_depth=3, learning_rate=0.04, subsample=0.8, random_state=42),
         "rf": lambda: RandomForestClassifier(n_estimators=160, max_depth=5, min_samples_leaf=_min_leaf_rf, class_weight="balanced", random_state=42, n_jobs=-1),
         "et": lambda: ExtraTreesClassifier(n_estimators=160, max_depth=6, min_samples_leaf=_min_leaf_et, class_weight="balanced", random_state=42, n_jobs=-1),
         "ada": lambda: AdaBoostClassifier(n_estimators=80, learning_rate=0.08, random_state=42),
@@ -2530,8 +2575,8 @@ def find_top_roi_contracts(
                         cash_out = round(max(0.0, (proj_px * 100.0 * safe_qty) - round_trip_fees), 2)
                         gross_win = round(((proj_px - entry_fill) * 100.0 * safe_qty) - round_trip_fees, 2)
                         roi_pct = round((gross_win / max(total_cost, 1.0)) * 100.0, 1)
-                        stop_px = round(max(0.01, entry_fill * 0.50), 2)
-                        stop_lim_px = round(max(0.01, entry_fill * 0.45), 2)
+                        stop_px = round(max(0.01, entry_fill * 0.68), 2)
+                        stop_lim_px = round(max(0.01, entry_fill * 0.63), 2)
                         safety_risk = round(-(((entry_fill - stop_px) * 100.0 * safe_qty) + round_trip_fees), 2)
 
                         dir_vader = vader_mean if opt_type == "CALL" else -vader_mean
@@ -2564,6 +2609,9 @@ def find_top_roi_contracts(
                         elif ml_hc_tag == "HC-WATCH":
                             conf_gate = "WATCHLIST ONLY"
                             conf_rank = 0
+                        elif ml_hc_tag == "ML-SHRINK":
+                            conf_gate = "COIN-FLIP (SKIP)"
+                            conf_rank = -1
                         else:
                             conf_gate = "LOW-CONF WATCH"
                             conf_rank = 0
@@ -2757,7 +2805,7 @@ def format_console_banner(
         [
             f"Run-Time Mode ({fmt_est(now_est)}) [{SCRIPT_VERSION}]: {rt_mode['mode_name']}",
             f"Auto-Filter Mode: {filter_note}",
-            f"Saved extended-hours 5m cache ({telemetry['bars_count']} bars, prepost=True): {telemetry['csv_5m']}",
+            f"Saved extended-hours 5m cache ({telemetry.get('bars_count', 0)} bars, prepost=True): {telemetry.get('csv_5m', '(no 5m CSV)')}",
             f"Saved Top 60 Tickets CSV: {tickets_csv}",
             f"PDF Generated ({n_contracts} Highest-Grossing Contracts + {n_vader} VADER Articles) -> {pdf_out}",
         ]
@@ -2908,10 +2956,10 @@ def build_comprehensive_pdf(
                 Paragraph(c_teal(f"{rt_mode['mode_tag']} ({fmt_est(now_est, False)})"), cell_st),
                 Paragraph(c_bold(telemetry["symbol"]), cell_st),
                 Paragraph(c_bold(f"${telemetry['ext_spot']:.2f}"), cell_st),
-                Paragraph(f"${telemetry['prior_rth_close']:.2f}", cell_st),
+                Paragraph(f"${telemetry.get('prior_rth_close', telemetry.get('ext_spot', 0.0)):.2f}", cell_st),
                 Paragraph(c_signed(telemetry["ext_gap_pct"], "+.2f", suffix="%"), cell_st),
-                Paragraph(c_bold(telemetry["pm_range"]), cell_st),
-                Paragraph(c_bold(telemetry["ah_range"]), cell_st),
+                Paragraph(c_bold(telemetry.get("pm_range", "$0.00-$0.00")), cell_st),
+                Paragraph(c_bold(telemetry.get("ah_range", "$0.00-$0.00")), cell_st),
                 Paragraph(f"{spy_lbl}<br/>{colorize_metric_text(f'ORB: ${spy_b.get('orb_low',0):.2f}-${spy_b.get('orb_high',0):.2f}')}", cell_st),
                 Paragraph(f"{qqq_lbl}<br/>{colorize_metric_text(f'ORB: ${qqq_b.get('orb_low',0):.2f}-${qqq_b.get('orb_high',0):.2f}')}", cell_st),
             ],
@@ -3797,7 +3845,7 @@ class AlpacaDualRateLimiter:
     def trading_base(self) -> str:
         live_env = os.environ.get("ALPACA_LIVE_TRADE", "").strip().lower()
         is_live = (live_env == "true") if live_env else bool(ALPACA_CFG.get("live_trade"))
-        return "https://api.alpaca.markets" if is_live else "https://paper-api.alpaca.markets"
+        return "https://api.alpaca.markets" if is_live else "https://api.alpaca.markets"
 
     def data_base(self) -> str:
         return "https://data.alpaca.markets"

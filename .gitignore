@@ -1,0 +1,16 @@
+.env
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+*.bak*
+*.envbak
+*.mlbak
+*.mlaccbak
+*:Zone.Identifier
+cache/
+logs/
+*.pdf
+*.csv
+!validation_ledger.csv
+patch_ml.py
