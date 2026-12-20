@@ -125,7 +125,7 @@ num_contracts = 1          # Number of option contracts per ticket
 budget_cap = 500.00        # Max dollar cost per contract unit
 option_filter = "ALL"      # "ALL", "CALL", or "PUT"
 only_confirmed = False     # True = require ORB+VWAP+SPY+QQQ confirmation for live 5-min entries
-avoid_rsi_extremes = True  # Filter overbought CALLs & oversold PUTs
+avoid_rsi_extremes = False  # Filter overbought CALLs & oversold PUTs
 min_gross_profit = 50.00   # Minimum projected dollar profit per ticket
 min_contract_price = 0.70  # Minimum option mid price
 min_stock_price = 15.00    # No penny stocks (skips stocks trading under $15.00 in market-wide scan)
@@ -2624,7 +2624,7 @@ def find_top_roi_contracts(
                         if win_prob_int >= int(round(CONFIDENCE_THRESHOLD * 100.0)) and best_hc_acc_val >= MIN_HC_ACC_FOR_GO:
                             conf_gate = "HIGH-CONF GO"
                             conf_rank = 2
-                        elif win_prob_int >= 52 and ml_hc_tag != "HC-WATCH":
+                        elif win_prob_int >= 55 and ml_hc_tag not in ("HC-WATCH", "ML-SHRINK"):
                             conf_gate = "MODERATE"
                             conf_rank = 1
                         elif ml_hc_tag == "HC-WATCH":

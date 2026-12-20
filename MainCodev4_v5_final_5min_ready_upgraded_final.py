@@ -120,7 +120,7 @@ except ImportError:
 # ==============================================================================
 ticker = ""                # Leave "" to scan active market tickers for top 60 highest-grossing
 num_contracts = 1          # Number of option contracts per ticket
-budget_cap = 300.00        # Max dollar cost per contract unit
+budget_cap = 400.00        # Max dollar cost per contract unit
 option_filter = "ALL"      # "ALL", "CALL", or "PUT"
 only_confirmed = False     # False = include unconfirmed/watchlist setups in MainCode; True = confirmed only
 avoid_rsi_extremes = True  # Filter overbought CALLs & oversold PUTs
@@ -2603,7 +2603,7 @@ def find_top_roi_contracts(
                         if win_prob_int >= int(round(CONFIDENCE_THRESHOLD * 100.0)) and best_hc_acc_val >= MIN_HC_ACC_FOR_GO:
                             conf_gate = "HIGH-CONF GO"
                             conf_rank = 2
-                        elif win_prob_int >= 52 and ml_hc_tag != "HC-WATCH":
+                        elif win_prob_int >= 55 and ml_hc_tag not in ("HC-WATCH", "ML-SHRINK"):
                             conf_gate = "MODERATE"
                             conf_rank = 1
                         elif ml_hc_tag == "HC-WATCH":
